@@ -1,7 +1,7 @@
 # Hand-maintained template for the `intentd` Homebrew formula, rendered by
 # scripts/render-sitter-homebrew-formula.sh and pushed to
 # intent-hq/homebrew-tap by .github/workflows/release-sitter.yml (replacing
-# the cargo-dist generated daemon formula). Placeholders: 0.1.55 and the
+# the cargo-dist generated daemon formula). Placeholders: 0.1.57 and the
 # required {{SHA256_*}} values and optional macOS Intel stanza from release archives.
 #
 # The archives ship the sitter — a self-updating supervisor shim renamed to
@@ -15,18 +15,18 @@
 class Intentd < Formula
   desc "Self-updating supervisor shim for the Intent backend daemon"
   homepage "https://github.com/intent-hq/intentd"
-  version "0.1.55"
+  version "0.1.57"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/intent-hq/intentd-releases/releases/download/sitter-v0.1.55/intentd-aarch64-apple-darwin.tar.xz"
-      sha256 "cae8e3bcdcda969faf3221b1bc3ea68d592d7655a9acb261b97a89d7e51f587c"
+      url "https://github.com/intent-hq/intentd-releases/releases/download/sitter-v0.1.57/intentd-aarch64-apple-darwin.tar.xz"
+      sha256 "f879a65477310401dcd482b6fc942cbf8d37a87a1ec027a4fae566ffdffb7a44"
     end
     on_intel do
-      version "0.1.55"
-      url "https://github.com/intent-hq/intentd-releases/releases/download/sitter-v0.1.55/intentd-x86_64-apple-darwin.tar.xz"
-      sha256 "6f1d48401f2eb8185ec6417aa371e95570358606dbe6782195db8a272fc0ded0"
+      version "0.1.57"
+      url "https://github.com/intent-hq/intentd-releases/releases/download/sitter-v0.1.57/intentd-x86_64-apple-darwin.tar.xz"
+      sha256 "f48acf228e39aa3b4aeac06944875f53465289bb465574f210d3c024d982197c"
     end
   end
 
@@ -34,12 +34,12 @@ class Intentd < Formula
   # host regardless of glibc version.
   on_linux do
     on_arm do
-      url "https://github.com/intent-hq/intentd-releases/releases/download/sitter-v0.1.55/intentd-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "783439b56c07211c0767bcc74b466d96b3769717ea11ea0e89d00b939ec67e53"
+      url "https://github.com/intent-hq/intentd-releases/releases/download/sitter-v0.1.57/intentd-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "b36169960b7c67b943fc2c8ac7e8327f8d455b6e0f28cd5cecb4daf7bd8b2985"
     end
     on_intel do
-      url "https://github.com/intent-hq/intentd-releases/releases/download/sitter-v0.1.55/intentd-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "02247367c00cfa0baeaafde960228e11287cfdec38750d4dad52e23c9c26c1ad"
+      url "https://github.com/intent-hq/intentd-releases/releases/download/sitter-v0.1.57/intentd-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "39be8cbf92dabd64734ec6a98709e384218a104b829bba22b61781099b07ad2a"
     end
   end
 
